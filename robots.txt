@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://havelockwaterdamagepros.com/sitemap.xml
